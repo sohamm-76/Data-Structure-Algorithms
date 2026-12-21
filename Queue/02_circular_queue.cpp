@@ -82,4 +82,5 @@ int main()
     q.push(5);
     cout << q.front() << endl;
     return 0;
+    
 }
